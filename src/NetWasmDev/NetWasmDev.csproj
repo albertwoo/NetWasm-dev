@@ -1,4 +1,4 @@
-﻿<Project Sdk="NetWasm.Sdk/0.18.0">
+﻿<Project Sdk="NetWasm.Sdk/0.18.1">
   <PropertyGroup>
     <TargetFramework>net10.0-netwasm</TargetFramework>
     <!-- A browser app: JavaScript calls the [JSExport] methods in Program.cs. -->
@@ -29,48 +29,48 @@
   <ItemGroup>
     <!-- Brings NetWasm.UI, the .nwui template compiler and the nwui.dom browser module. -->
     <PackageReference Include="Markdig" Version="1.8.0" />
-    <PackageReference Include="NwUi.Browser" Version="0.23.0" />
+    <PackageReference Include="NwUi.Browser" Version="0.24.0" />
   </ItemGroup>
   <ItemGroup>
     <!-- Published at the site root: wwwroot\index.html becomes /index.html. -->
     <Content Include="wwwroot\**" CopyToPublishDirectory="PreserveNewest" Link="%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.App.Ref" Version="0.18.0">
+    <PackageReference Update="NetWasm.App.Ref" Version="0.18.1">
       <IncludeAssets>compile; analyzers</IncludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.App.Runtime" Version="0.18.0" />
+    <PackageReference Update="NetWasm.App.Runtime" Version="0.18.1" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Compiler.Tasks" Version="0.18.0" />
+    <PackageReference Update="NetWasm.Compiler.Tasks" Version="0.18.1" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Hosting" Version="0.18.0">
+    <PackageReference Update="NetWasm.Hosting" Version="0.18.1">
       <IncludeAssets>build; native; contentfiles; buildtransitive</IncludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Hosting.Build" Version="0.18.0">
+    <PackageReference Update="NetWasm.Hosting.Build" Version="0.18.1">
       <IncludeAssets>build; native; contentfiles; buildtransitive</IncludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Ref" Version="0.18.0">
+    <PackageReference Update="NetWasm.Ref" Version="0.18.1">
       <IncludeAssets>compile; analyzers</IncludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Runtime.Pack" Version="0.18.0">
+    <PackageReference Update="NetWasm.Runtime.Pack" Version="0.18.1">
       <IncludeAssets>build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Runtime.Wasm32" Version="0.18.0" />
+    <PackageReference Update="NetWasm.Runtime.Wasm32" Version="0.18.1" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Update="NetWasm.Toolchain" Version="0.18.0">
+    <PackageReference Update="NetWasm.Toolchain" Version="0.18.1">
       <IncludeAssets>build; native; contentfiles; buildtransitive</IncludeAssets>
     </PackageReference>
   </ItemGroup>
